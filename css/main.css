@@ -1,0 +1,267 @@
+:root {
+  --standard-color: rgb(5, 53, 101);
+  --standard-background-color: rgba(224, 238, 255, 0.5);
+  --standard-line-color: rgb(67, 126, 255);
+}
+
+body {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  row-gap: 10px;
+  margin: 10px 50px 10px 50px;
+}
+
+.wrapper {
+  display: flex;
+  background-color: var(--standard-color);
+  border-radius: 10px;
+  height: 90px;
+  align-items: center;
+  justify-content: end;
+  padding-left: 30px;
+  padding-bottom: 5px;
+}
+
+.wrapper__logo {
+  margin-right: auto;
+  height: 70px;
+}
+
+.wrapper__logo-pic {
+  width: 70px;
+  height: 70px;
+  border-radius: 70px;
+}
+
+.header__list-menu {
+  display: flex;
+  column-gap: 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  padding-right: 30px;
+}
+
+main {
+  background-color: var(--standard-background-color);
+  color: var(--standard-color);
+  padding: 0px 30px 30px 30px;
+  border: 3px solid var(--standard-color);
+  border-radius: 10px;
+}
+
+figure {
+  margin: 0;
+}
+
+figure img {
+  border-radius: 20px;
+}
+
+h1 {
+  font-size: 50px;
+  margin: 10px;
+}
+
+h1, h2 {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 700;
+}
+
+h3 {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 5px;
+}
+
+hr {
+  height: 5px;
+  background-color: var(--standard-color);
+}
+
+.header__item a {
+  color: white;
+  transition: color 0.5s;
+  text-decoration: none;
+}
+
+.link-to-schedule {
+  color: var(--standard-color);
+  transition: color 0.5s;
+  text-decoration: none;
+}
+
+a:hover {
+  color: rgb(75, 250, 135);
+}
+
+a:active {
+  color: rgb(25, 190, 80);
+}
+
+img {
+  border: 3px solid var(--standard-color);
+}
+
+ul {
+  list-style-type: none;
+  margin-left: -40px;
+}
+
+figure {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+table, th, td {
+  padding: 5px;
+  width: 100%;
+  table-layout: fixed;
+  border: 3px solid var(--standard-color);
+  border-collapse: collapse;
+}
+
+th {
+  color: white;
+  background-color: var(--standard-line-color);
+}
+
+.building-faculty-mathematics {
+  border-radius: 50px;
+}
+
+.news-content {
+  display: flex;
+  column-gap: 20px;
+  text-align: justify;
+}
+
+.news-img {
+  width: 300px;
+  height: 300px;
+  border-radius: 15px;
+}
+
+.date {
+  font-weight: bold;
+}
+
+.contacts {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 20px;
+  row-gap: 20px;
+  padding-top: 20px;
+  justify-content: space-evenly;
+  margin-bottom: 30px;
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 330px;
+  height: 580px;
+  padding: 10px;
+  border: 3px solid var(--standard-color);
+  border-radius: 10px;
+  box-shadow: 4px 4px 4px 4px rgba(5, 53, 101, 0.5);
+}
+
+.contact-photo {
+  background-color: var(--standard-background-color);
+  width: 200px;
+  height: 200px;
+  border-radius: 10px;
+}
+
+.contact-position {
+  text-align: center;
+  margin: 10px -10px 20px -10px;
+  color: white;
+  background-color: var(--standard-line-color);
+}
+
+.contact-position h2 {
+  margin: 5px 10px 5px 10px;
+}
+
+.contact-name {
+  padding: 0px 10px 0px 10px;
+}
+
+.contact-information {
+  padding: 0px 10px 10px 10px;
+}
+
+.contacts-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+}
+
+form {
+  padding: 10px;
+  width: 50%;
+  min-width: 500px;
+  border: 3px solid var(--standard-color);
+  border-radius: 10px;
+}
+
+.contacts-form h2 {
+  margin: 0px;
+  text-align: center;
+}
+
+.contacts-form label {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.contacts-form input, textarea {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--standard-background-color);
+  height: 30px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 3px solid var(--standard-color);
+  width: 100%;
+}
+
+.form-field {
+  margin: 0px 10px 10px 0px;
+}
+
+.message textarea {
+  height: 500px;
+}
+
+.contacts-form button {
+  height: 40px;
+  width: 100%;
+  color: white;
+  background-color: var(--standard-color);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  border-radius: 10px;
+}
+
+.footer__text{
+  display: flex;
+  background-color: var(--standard-color);
+  border-radius: 10px;
+  color: white;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  height: 90px;
+}
